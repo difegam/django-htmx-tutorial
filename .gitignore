@@ -84,3 +84,4 @@ ipython_config.py
 
 # Windows artifacts (if collaborators use Windows)
 Thumbs.db
+tailwind.config.js

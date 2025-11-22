@@ -1,5 +1,4 @@
 set dotenv-load := true
-alias dj-rs := dj-runserver
 
 # Available recipes
 @_:

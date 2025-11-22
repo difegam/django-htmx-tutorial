@@ -50,12 +50,14 @@ DJANGO_APPS = [
     'django.contrib.staticfiles',
 ]
 THIRD_PARTY_APPS = [
+    'django_extensions',
     'allauth',
     'allauth.account',
 ]
 LOCAL_APPS = [
     'config',
     'users',
+    'core',
 ]
 
 INSTALLED_APPS = [*DJANGO_APPS, *THIRD_PARTY_APPS, *LOCAL_APPS]

@@ -1,0 +1,42 @@
+{% extends "_base.html" %}
+
+{% block navigation %}
+    {% comment %} Remove nav {% endcomment %}
+{% endblock navigation %}
+
+{% block content %}
+    <h1 class="mb-4 text-4xl font-bold tracking-tight text-heading md:text-5xl lg:text-6xl">Hello World!</h1>
+
+    <p>{% lorem 2 %}</p>
+
+    <hr />
+
+    <h3>Our products</h3>
+    <table id="product-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Product A</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Product B</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Product C</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <button class="btn">Get more</button>
+{% endblock content %}
+
+{% block footer %}
+{% endblock footer %}
